@@ -1,0 +1,364 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@font-face {
+  font-family: 'FreeSans BN';
+  src: url('/fonts/FreeSansBN.ttf') format('truetype');
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'FreeSerif BN';
+  src: url('/fonts/FreeSerifBN.ttf') format('truetype');
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'SolaimanLipi';
+  src: url('/fonts/SolaimanLipi.ttf') format('truetype');
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Kalpurush';
+  src: url('/fonts/kalpurush.ttf') format('truetype');
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'NikoshBAN';
+  src: url('/fonts/Nikosh.ttf') format('truetype');
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'SutonnyOMJ';
+  src: url('/fonts/SutonnyOMJ.ttf') format('truetype');
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Siyam Rupali';
+  src: url('/fonts/Siyamrupali.ttf') format('truetype');
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Noto Sans Bengali';
+  src: url('/fonts/NotoSansBengali-Regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Noto Sans Bengali';
+  src: url('/fonts/NotoSansBengali-Bold.ttf') format('truetype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Noto Serif Bengali';
+  src: url('/fonts/NotoSerifBengali-Regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Noto Serif Bengali';
+  src: url('/fonts/NotoSerifBengali-Bold.ttf') format('truetype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Hind Siliguri';
+  src: url('/fonts/HindSiliguri-400.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Hind Siliguri';
+  src: url('/fonts/HindSiliguri-700.ttf') format('truetype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Tiro Bangla';
+  src: url('/fonts/TiroBangla-400.ttf') format('truetype');
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Tiro Bangla';
+  src: url('/fonts/TiroBangla-400Italic.ttf') format('truetype');
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Galada';
+  src: url('/fonts/Galada-400.ttf') format('truetype');
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Roboto';
+  src: url('/fonts/Roboto-400.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Roboto';
+  src: url('/fonts/Roboto-700.ttf') format('truetype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Roboto';
+  src: url('/fonts/Roboto-400Italic.ttf') format('truetype');
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Inter';
+  src: url('/fonts/Inter-400.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Inter';
+  src: url('/fonts/Inter-700.ttf') format('truetype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Poppins';
+  src: url('/fonts/Poppins-400.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Poppins';
+  src: url('/fonts/Poppins-700.ttf') format('truetype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Open Sans';
+  src: url('/fonts/OpenSans-400.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Open Sans';
+  src: url('/fonts/OpenSans-700.ttf') format('truetype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Merriweather';
+  src: url('/fonts/Merriweather-400.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Merriweather';
+  src: url('/fonts/Merriweather-700.ttf') format('truetype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Merriweather';
+  src: url('/fonts/Merriweather-400Italic.ttf') format('truetype');
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Playfair Display';
+  src: url('/fonts/PlayfairDisplay-400.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Playfair Display';
+  src: url('/fonts/PlayfairDisplay-700.ttf') format('truetype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'JetBrains Mono';
+  src: url('/fonts/JetBrainsMono-Regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'JetBrains Mono';
+  src: url('/fonts/JetBrainsMono-Bold.ttf') format('truetype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+
+:root {
+  --app-canvas-bg: #F8F7F4;
+}
+
+:root[data-surface="crisp"] {
+  --app-canvas-bg: #F8FAFC;
+}
+
+:root[data-surface="sepia"] {
+  --app-canvas-bg: #F4EFE6;
+}
+
+:root[data-accent="blue"] {
+  --color-teal-50: oklch(97% 0.014 254.604);
+  --color-teal-200: oklch(88.2% 0.059 254.128);
+  --color-teal-300: oklch(80.9% 0.105 251.813);
+  --color-teal-400: oklch(72.7% 0.155 254.624);
+  --color-teal-500: oklch(69.5% 0.175 256.815);
+  --color-teal-600: oklch(54.6% 0.245 262.881);
+  --color-teal-700: oklch(48.8% 0.243 264.376);
+  --color-teal-800: oklch(42.4% 0.199 265.638);
+  --color-teal-900: oklch(37.9% 0.146 265.522);
+  --color-teal-950: oklch(28.2% 0.091 267.935);
+}
+
+:root[data-accent="rose"] {
+  --color-teal-50: oklch(96.9% 0.015 12.422);
+  --color-teal-200: oklch(89.2% 0.058 10.001);
+  --color-teal-300: oklch(81% 0.117 11.638);
+  --color-teal-400: oklch(73.2% 0.175 13.428);
+  --color-teal-500: oklch(69.8% 0.196 15.439);
+  --color-teal-600: oklch(58.6% 0.253 17.585);
+  --color-teal-700: oklch(51.4% 0.222 16.935);
+  --color-teal-800: oklch(45.5% 0.188 13.697);
+  --color-teal-900: oklch(41% 0.159 10.272);
+  --color-teal-950: oklch(27.1% 0.105 12.094);
+}
+
+:root[data-accent="violet"] {
+  --color-teal-50: oklch(96.9% 0.016 293.756);
+  --color-teal-200: oklch(89.4% 0.057 293.283);
+  --color-teal-300: oklch(81.1% 0.111 293.571);
+  --color-teal-400: oklch(73.2% 0.168 293.541);
+  --color-teal-500: oklch(69.6% 0.195 292.717);
+  --color-teal-600: oklch(54.1% 0.281 293.009);
+  --color-teal-700: oklch(49.1% 0.27 292.581);
+  --color-teal-800: oklch(43.2% 0.232 292.759);
+  --color-teal-900: oklch(38% 0.189 293.745);
+  --color-teal-950: oklch(28.3% 0.141 291.089);
+}
+
+:root[data-accent="emerald"] {
+  --color-teal-50: oklch(97.9% 0.021 166.113);
+  --color-teal-200: oklch(90.5% 0.093 164.15);
+  --color-teal-300: oklch(84.5% 0.143 164.978);
+  --color-teal-400: oklch(76.5% 0.177 163.223);
+  --color-teal-500: oklch(69.6% 0.17 162.48);
+  --color-teal-600: oklch(59.6% 0.145 163.225);
+  --color-teal-700: oklch(50.8% 0.118 165.612);
+  --color-teal-800: oklch(43.2% 0.095 166.913);
+  --color-teal-900: oklch(37.8% 0.077 168.94);
+  --color-teal-950: oklch(26.2% 0.051 172.552);
+}
+
+:root[data-accent="amber"] {
+  --color-teal-50: oklch(98.7% 0.022 95.277);
+  --color-teal-200: oklch(92.4% 0.12 95.746);
+  --color-teal-300: oklch(87.9% 0.169 91.605);
+  --color-teal-400: oklch(82.8% 0.189 84.429);
+  --color-teal-500: oklch(76.9% 0.188 70.08);
+  --color-teal-600: oklch(62.6% 0.179 54.318);
+  --color-teal-700: oklch(50.5% 0.153 47.998);
+  --color-teal-800: oklch(44.3% 0.132 46.201);
+  --color-teal-900: oklch(39.4% 0.108 45.904);
+  --color-teal-950: oklch(27.9% 0.077 45.635);
+}
+
+@layer base {
+  html {
+    font-family: 'FreeSans BN', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  body {
+    overscroll-behavior-y: contain;
+  }
+}
+
+.pb-safe {
+  padding-bottom: max(0.25rem, env(safe-area-inset-bottom));
+}
+
+.pt-safe {
+  padding-top: env(safe-area-inset-top);
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.reader-night canvas {
+  filter: invert(0.92) hue-rotate(180deg);
+}
+
+@keyframes sheetSlideUp {
+  from {
+    transform: translateY(100%);
+    opacity: 0.7;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+.animate-sheet-up {
+  animation: sheetSlideUp 0.22s cubic-bezier(0.16, 1, 0.3, 1);
+}

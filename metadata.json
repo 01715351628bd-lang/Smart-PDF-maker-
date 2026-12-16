@@ -1,0 +1,8 @@
+{
+  "name": "PDF মেকার",
+  "description": "অফলাইন বাংলা ও ইংরেজি PDF মেকার, বিজয় থেকে ইউনিকোড কনভার্টার এবং PDF রিডার মোবাইল অ্যাপ।",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
